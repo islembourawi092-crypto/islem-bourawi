@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commande — ArtShop</title>
+<meta name="description" content="ArtShop, boutique de matériel artistique classé par technique : huile, acrylique, aquarelle, dessin, supports.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎨%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="commande">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <a class="logo" href="index.html" aria-label="ArtShop, accueil"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="currentColor"/><circle cx="13" cy="16" r="3" fill="#fbbf24"/><circle cx="21" cy="12" r="3" fill="#60a5fa"/><circle cx="28" cy="18" r="3" fill="#34d399"/><circle cx="24" cy="27" r="4" fill="#fff"/></svg><span>ArtShop</span></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu">☰</button>
+  <nav id="menu" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="produits.html">Catalogue</a></li><li><a href="panier.html" aria-current="page">Panier <span class="badge" aria-label="articles">0</span></a></li></ul></nav>
+</header>
+<main id="contenu" tabindex="-1">
+<h1>Passer la commande</h1>
+<div class="cmd" id="cmd">
+<form id="form" novalidate aria-label="Formulaire de commande">
+  <fieldset><legend>Vos coordonnées</legend>
+    <div class="ch"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required><span class="err" aria-live="polite"></span></div>
+    <div class="ch"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="family-name" required><span class="err" aria-live="polite"></span></div>
+    <div class="ch"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err" aria-live="polite"></span></div>
+    <div class="ch"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel" placeholder="+216 20 123 456" required><span class="err" aria-live="polite"></span></div>
+    <div class="ch"><label for="adresse">Adresse de livraison</label><textarea id="adresse" name="adresse" rows="3" autocomplete="street-address" required></textarea><span class="err" aria-live="polite"></span></div>
+  </fieldset>
+  <fieldset><legend>Mode de livraison</legend>
+    <label class="rad"><input type="radio" name="livraison" value="standard" checked> Standard (3 à 5 jours) — 8,00 DT <small>(offert dès 200 DT)</small></label>
+    <label class="rad"><input type="radio" name="livraison" value="express"> Express (24 à 48 h) — 15,00 DT</label>
+    <label class="rad"><input type="radio" name="livraison" value="retrait"> Retrait en boutique — gratuit</label>
+  </fieldset>
+  <fieldset><legend>Paiement (fictif)</legend>
+    <label class="rad"><input type="radio" name="paiement" value="carte" checked> Carte bancaire</label>
+    <label class="rad"><input type="radio" name="paiement" value="paypal"> PayPal</label>
+    <label class="rad"><input type="radio" name="paiement" value="livraison"> Paiement à la livraison</label>
+    <div id="carte">
+      <div class="ch"><label for="numcarte">Numéro de carte</label><input id="numcarte" inputmode="numeric" placeholder="1234 5678 9012 3456" autocomplete="off"><span class="err" aria-live="polite"></span></div>
+      <div class="ch"><label for="exp">Expiration (MM/AA)</label><input id="exp" placeholder="08/28" autocomplete="off"><span class="err" aria-live="polite"></span></div>
+      <div class="ch"><label for="cvc">Code CVC</label><input id="cvc" inputmode="numeric" maxlength="3" autocomplete="off"><span class="err" aria-live="polite"></span></div>
+    </div>
+  </fieldset>
+  <button class="btn" type="submit">Valider la commande</button>
+</form>
+<aside class="recap" aria-labelledby="h-rec"><h2 id="h-rec">Récapitulatif</h2><div id="recap"></div></aside>
+</div>
+</main>
+<footer class="pied"><p>© 2026 ArtShop — Matériel artistique pour peintres et dessinateurs.</p><p>Projet pédagogique : le paiement est fictif.</p></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

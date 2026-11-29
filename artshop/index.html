@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil — ArtShop</title>
+<meta name="description" content="ArtShop, boutique de matériel artistique classé par technique : huile, acrylique, aquarelle, dessin, supports.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎨%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="accueil">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <a class="logo" href="index.html" aria-label="ArtShop, accueil"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="currentColor"/><circle cx="13" cy="16" r="3" fill="#fbbf24"/><circle cx="21" cy="12" r="3" fill="#60a5fa"/><circle cx="28" cy="18" r="3" fill="#34d399"/><circle cx="24" cy="27" r="4" fill="#fff"/></svg><span>ArtShop</span></a>
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu">☰</button>
+  <nav id="menu" aria-label="Navigation principale"><ul><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="produits.html">Catalogue</a></li><li><a href="panier.html">Panier <span class="badge" aria-label="articles">0</span></a></li></ul></nav>
+</header>
+<main id="contenu" tabindex="-1">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-txt"><p class="sur">La maison des esprits créatifs</p><h1 id="h1">L’art commence ici<span>.</span></h1><p>Des couleurs qui inspirent, des outils choisis avec soin et tout le nécessaire pour donner vie à vos idées.</p><p><a class="btn" href="produits.html">Explorer le catalogue</a></p></div>
+  <div class="hero-img"><img src="images/hero1.jpg" alt="" width="900" height="1200"><img src="images/hero2.jpg" alt="" width="900" height="1200"><img src="images/hero3.jpg" alt="" width="900" height="1200"></div>
+</section>
+<section aria-labelledby="h-cat"><div class="tete-sec"><h2 id="h-cat">Par technique</h2><a class="lien" href="produits.html">Tout voir →</a></div><div class="cats"><a class="cat" href="produits.html?tech=Peinture"><img src="images/cat-huile.jpg" alt="" width="600" height="750" loading="lazy"><span class="cat-t"><strong>Peinture</strong><small>Acrylique, couleurs et médiums</small></span></a><a class="cat" href="produits.html?tech=Acrylique"><img src="images/cat-acrylique.jpg" alt="" width="600" height="750" loading="lazy"><span class="cat-t"><strong>Acrylique</strong><small>Séchage rapide, couleurs vives</small></span></a><a class="cat" href="produits.html?tech=Aquarelle"><img src="images/cat-aquarelle.jpg" alt="" width="600" height="750" loading="lazy"><span class="cat-t"><strong>Aquarelle</strong><small>Godets, papiers, transparence</small></span></a><a class="cat" href="produits.html?tech=Dessin"><img src="images/cat-dessin.jpg" alt="" width="600" height="750" loading="lazy"><span class="cat-t"><strong>Dessin</strong><small>Crayons, fusain, carnets</small></span></a><a class="cat" href="produits.html?tech=Supports"><img src="images/cat-supports.jpg" alt="" width="600" height="750" loading="lazy"><span class="cat-t"><strong>Supports</strong><small>Toiles et chevalets</small></span></a></div></section>
+<section aria-labelledby="h-vedette"><div class="tete-sec"><h2 id="h-vedette">Sélection</h2><a class="lien" href="produits.html">Catalogue complet →</a></div><div class="grille" id="vedette"></div></section>
+<section class="engage" aria-label="Nos engagements"><div><span>01</span><h3>Classé par technique</h3><p>Trouvez en quelques clics le matériel adapté à votre pratique.</p></div><div><span>02</span><h3>Livraison offerte dès 200 DT</h3><p>Standard, express ou retrait en boutique.</p></div><div><span>03</span><h3>Conseils d’artistes</h3><p>Une sélection testée, des produits durables et pigmentés.</p></div></section>
+</main>
+<footer class="pied"><p>© 2026 ArtShop — Matériel artistique pour peintres et dessinateurs.</p><p>Projet pédagogique : le paiement est fictif.</p></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
